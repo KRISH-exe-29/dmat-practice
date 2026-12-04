@@ -4,7 +4,7 @@
 
 **Offline exam simulator and training app for the dMAT (Digitaler Mastertest)**
 
-### ▶ [Open the app](https://krishna-ittl.github.io/dmat-practice/)
+### ▶ [Open the app](https://krish-exe-29.github.io/dmat-practice/)
 
 <img src="images/home.png" alt="Home screen" width="820">
 
